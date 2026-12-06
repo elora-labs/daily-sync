@@ -1,0 +1,80 @@
+name: scrape
+on:
+  schedule:
+    - cron: "40 9 * * *"   # 10:40 Skopje (UTC+1); markets publish by 10:00
+  workflow_dispatch:
+    inputs:
+      chains:
+        description: 'JSON list of chains'
+        default: '["vero","spar","zur","zito","ramstore","kam","stokomak"]'
+      limit_stores:
+        description: "max stores per chain (empty = all)"
+        default: ""
+      limit_pages:
+        description: "max pages per store (empty = all)"
+        default: ""
+      branch:
+        description: "branch to publish data to"
+        default: "data"
+permissions:
+  contents: write
+concurrency:
+  group: scrape-${{ github.event.inputs.branch || 'data' }}
+jobs:
+  chain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        chain: ${{ fromJSON(github.event.inputs.chains || '["vero","spar","zur","zito","ramstore","kam","stokomak"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 lxml pdfplumber
+      - run: cd scrapers && python ${{ matrix.chain }}.py ${{ github.event.inputs.limit_stores }} ${{ github.event.inputs.limit_pages }}
+        env:
+          DATA_DIR: ${{ github.workspace }}/data
+          KAM_DEBUG: ${{ github.event.inputs.branch == 'test-data' && '1' || '' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: data-${{ matrix.chain }}
+          path: data
+          retention-days: 2
+  publish:
+    needs: chain
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Start from previous snapshot (keeps chains that failed or were not run)
+        run: |
+          git clone -q --depth 1 -b "${{ github.event.inputs.branch || 'data' }}" \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" prev || true
+          mkdir -p site && [ -d prev/data ] && cp -r prev/data site/ || true
+      - run: python scrapers/build_index.py parts site/data
+      - name: Price history (baseline once, then daily changes) on the history branch
+        if: ${{ (github.event.inputs.branch || 'data') == 'data' }}
+        run: |
+          git clone -q --depth 1 -b history \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" hist \
+            || { mkdir hist && cd hist && git init -q -b history && cd ..; }
+          python scrapers/history.py prev/data site/data hist "$(TZ=Europe/Skopje date +%F)"
+          cd hist
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A && git commit -qm "history $(TZ=Europe/Skopje date +%F)" || echo "no changes"
+          git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" HEAD:history
+      - name: Push snapshot (no history) to data branch
+        run: |
+          cd site
+          git init -q -b "${{ github.event.inputs.branch || 'data' }}"
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A && git commit -qm "prices $(date -u +%F)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" HEAD
