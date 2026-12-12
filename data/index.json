@@ -1,0 +1,54 @@
+{
+ "generated_utc": "2026-12-12T11:00:20Z",
+ "chains": {
+  "kam": {
+   "stores": 85,
+   "ok": 85,
+   "products": 145906,
+   "updated_utc": "2026-12-12T11:00:20Z",
+   "errors": []
+  },
+  "ramstore": {
+   "stores": 36,
+   "ok": 36,
+   "products": 294016,
+   "updated_utc": "2026-12-12T11:00:20Z",
+   "errors": []
+  },
+  "spar": {
+   "stores": 60,
+   "ok": 60,
+   "products": 412554,
+   "updated_utc": "2026-12-12T11:00:20Z",
+   "errors": []
+  },
+  "vero": {
+   "stores": 17,
+   "ok": 17,
+   "products": 239134,
+   "updated_utc": "2026-12-12T11:00:20Z",
+   "errors": []
+  },
+  "zur": {
+   "stores": 21,
+   "ok": 21,
+   "products": 111468,
+   "updated_utc": "2026-12-12T11:00:20Z",
+   "errors": []
+  },
+  "stokomak": {
+   "stores": 81,
+   "ok": 81,
+   "products": 203852,
+   "updated_utc": "2026-12-11T11:38:06Z",
+   "errors": []
+  },
+  "zito": {
+   "stores": 95,
+   "ok": 95,
+   "products": 417178,
+   "updated_utc": "2026-12-11T11:38:06Z",
+   "errors": []
+  }
+ }
+}

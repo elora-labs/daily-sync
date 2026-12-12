@@ -1,0 +1,602 @@
+[
+ {
+  "id": "1",
+  "name": "SPAR M.1 Štip Centar",
+  "city": "Stip",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 6611,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "2",
+  "name": "SPAR M.2 Pehčevo",
+  "city": "Pehcevo",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 4933,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "3",
+  "name": "SPAR M.3 Strumica",
+  "city": "Strumica",
+  "products_listed": 81964,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 14428,
+  "listed": 81964,
+  "pages": 164
+ },
+ {
+  "id": "4",
+  "name": "SPAR M.4 Štip",
+  "city": "Stip",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 4675,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "5",
+  "name": "SPAR M.5 Radoviš",
+  "city": "Radovis",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 6616,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "6",
+  "name": "SPAR M.6 Štip Babi",
+  "city": "Stip",
+  "products_listed": 0,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 0,
+  "listed": 0,
+  "pages": 1
+ },
+ {
+  "id": "7",
+  "name": "SPAR M.7 Radoviš Bolnica",
+  "city": "Radovis",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3158,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "8",
+  "name": "SPAR M.10 Radoviš Bulevar",
+  "city": "Radovis",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3583,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "9",
+  "name": "SPAR M.11 Gevgelija",
+  "city": "Gevgelija",
+  "products_listed": 81956,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 11608,
+  "listed": 81956,
+  "pages": 164
+ },
+ {
+  "id": "10",
+  "name": "SPAR M.12 Kočani Avtobuska",
+  "city": "Kocani",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3934,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "11",
+  "name": "SPAR M.14 Delčevo",
+  "city": "Delcevo",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 2674,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "12",
+  "name": "SPAR M.15 Delčevo",
+  "city": "Delcevo",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 4079,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "13",
+  "name": "SPAR M.16 Delčevo",
+  "city": "Delcevo",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 2765,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "14",
+  "name": "SPAR M.17 s.Dabile Strumica",
+  "city": "Dabile",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3223,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "15",
+  "name": "SPAR M.18 Makedonska Kamenica",
+  "city": "Kamenica",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 4487,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "16",
+  "name": "SPAR M.19 Delčevo",
+  "city": "Delcevo",
+  "products_listed": 81956,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 13957,
+  "listed": 81956,
+  "pages": 164
+ },
+ {
+  "id": "17",
+  "name": "SPAR M.20 Berovo",
+  "city": "Berovo",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 6576,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "18",
+  "name": "SPAR M.21 Strumica",
+  "city": "Strumica",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3573,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "19",
+  "name": "SPAR M.22 Negotino",
+  "city": "Negotino",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 10551,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "20",
+  "name": "SPAR M.23 Kumanovo",
+  "city": "Kumanovo",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 5314,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "21",
+  "name": "SPAR M.24 Štip 8mi Noemvri",
+  "city": "Stip",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 10711,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "22",
+  "name": "SPAR M.25 Štip nas.Babi",
+  "city": "Stip",
+  "products_listed": 74690,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 10495,
+  "listed": 74690,
+  "pages": 150
+ },
+ {
+  "id": "23",
+  "name": "SPAR M.26 s.Rusinovo Berovo",
+  "city": "Rusinovo",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3009,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "24",
+  "name": "SPAR M.27 Kavadarci",
+  "city": "Kavadarci",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 7096,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "25",
+  "name": "SPAR M.28 Gevgelija",
+  "city": "Gevgelija",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 8990,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "26",
+  "name": "SPAR M.29 Kočani Pazar",
+  "city": "Kocani",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3992,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "27",
+  "name": "SPAR M.30 Kočani (Sivi Dom)",
+  "city": "Kocani",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 2948,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "28",
+  "name": "SPAR M.32 Radoviš Sara",
+  "city": "Radovis",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 2181,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "29",
+  "name": "SPAR M.33 Bosilovo",
+  "city": "Bosilovo",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 2745,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "30",
+  "name": "SPAR M.34 Zrnovci",
+  "city": "Zrnovci",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 4339,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "31",
+  "name": "SPAR M.37 Strumica Bulevar",
+  "city": "Strumica",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3089,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "32",
+  "name": "SPAR M.38 Strumica Čiflik",
+  "city": "Strumica",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 7475,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "33",
+  "name": "SPAR M.39 Novo Selo",
+  "city": "Strumica",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 7916,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "34",
+  "name": "SPAR M.40 Štip Pazar",
+  "city": "Stip",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3706,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "35",
+  "name": "SPAR M.42 Štip Promaja",
+  "city": "Stip",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3287,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "36",
+  "name": "SPAR M.43 Štip Sewak 1",
+  "city": "Stip",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3920,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "37",
+  "name": "SPAR M.44 Štip Bolnica",
+  "city": "Stip",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 1734,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "38",
+  "name": "SPAR M.46 Štip Trgovski centar",
+  "city": "Stip",
+  "products_listed": 74712,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 6481,
+  "listed": 74712,
+  "pages": 150
+ },
+ {
+  "id": "39",
+  "name": "SPAR M.50 Bitola",
+  "city": "Bitola",
+  "products_listed": 81947,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 11500,
+  "listed": 81947,
+  "pages": 164
+ },
+ {
+  "id": "40",
+  "name": "SPAR M.51 Struga",
+  "city": "Struga",
+  "products_listed": 81944,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 12618,
+  "listed": 81944,
+  "pages": 164
+ },
+ {
+  "id": "41",
+  "name": "SPAR M.55 Kumanovo",
+  "city": "Kumanovo",
+  "products_listed": 81957,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 13022,
+  "listed": 81957,
+  "pages": 164
+ },
+ {
+  "id": "42",
+  "name": "SPAR M.58 Probištip",
+  "city": "Probistip",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 7886,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "43",
+  "name": "SPAR M.60 Štip Avtokomanda",
+  "city": "Stip",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 2215,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "44",
+  "name": "SPAR M.62 Strumica",
+  "city": "Strumica",
+  "products_listed": 74702,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 4524,
+  "listed": 74702,
+  "pages": 150
+ },
+ {
+  "id": "45",
+  "name": "SPAR M.63 Štip Sewak",
+  "city": "Stip",
+  "products_listed": 74706,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 10868,
+  "listed": 74706,
+  "pages": 150
+ },
+ {
+  "id": "46",
+  "name": "SPAR M.65 Kumanovo",
+  "city": "Kumanovo",
+  "products_listed": 81967,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 14207,
+  "listed": 81967,
+  "pages": 164
+ },
+ {
+  "id": "47",
+  "name": "SPAR M.66 Štip",
+  "city": "Stip",
+  "products_listed": 81966,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 14983,
+  "listed": 81966,
+  "pages": 164
+ },
+ {
+  "id": "48",
+  "name": "SPAR M.67 Skopje - Butel",
+  "city": "Skopje",
+  "products_listed": 74700,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 6736,
+  "listed": 74700,
+  "pages": 150
+ },
+ {
+  "id": "49",
+  "name": "SPAR M.68 Rasadnik",
+  "city": "Skopje",
+  "products_listed": 74718,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 10628,
+  "listed": 74718,
+  "pages": 150
+ },
+ {
+  "id": "50",
+  "name": "SPAR M.69 Avtokomanda",
+  "city": "Skopje",
+  "products_listed": 74718,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 7407,
+  "listed": 74718,
+  "pages": 150
+ },
+ {
+  "id": "51",
+  "name": "SPAR M.70 Taftalixe",
+  "city": "Skopje",
+  "products_listed": 81968,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 12570,
+  "listed": 81968,
+  "pages": 164
+ },
+ {
+  "id": "52",
+  "name": "SPAR M.71 Probištip",
+  "city": "Probistip",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3208,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "53",
+  "name": "SPAR M.75 Xevahir",
+  "city": "Skopje",
+  "products_listed": 81951,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 12983,
+  "listed": 81951,
+  "pages": 164
+ },
+ {
+  "id": "59",
+  "name": "SPAR M.53 TETOVO",
+  "city": "TETOVO",
+  "products_listed": 81944,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 9599,
+  "listed": 81944,
+  "pages": 164
+ },
+ {
+  "id": "54",
+  "name": "SPAR M.76 Ilinden",
+  "city": "Skopje",
+  "products_listed": 81968,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 10861,
+  "listed": 81968,
+  "pages": 164
+ },
+ {
+  "id": "55",
+  "name": "SPAR M.77 Kočani",
+  "city": "Kocani",
+  "products_listed": 81966,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 11957,
+  "listed": 81966,
+  "pages": 164
+ },
+ {
+  "id": "56",
+  "name": "SPAR M.78 Štip pred Novo selo",
+  "city": "Stip",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 2611,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "57",
+  "name": "SPAR M.79 Kočani",
+  "city": "Kocani",
+  "products_listed": 74689,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3389,
+  "listed": 74689,
+  "pages": 150
+ },
+ {
+  "id": "58",
+  "name": "SPAR M.80 Štip pred KBanka",
+  "city": "Stip",
+  "products_listed": 74723,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 3826,
+  "listed": 74723,
+  "pages": 150
+ },
+ {
+  "id": "60",
+  "name": "SPAR M.64 VELES",
+  "city": "VELES",
+  "products_listed": 81966,
+  "updated": "2026-12-12T10:12:52.000000Z",
+  "products": 14097,
+  "listed": 81966,
+  "pages": 164
+ }
+]
