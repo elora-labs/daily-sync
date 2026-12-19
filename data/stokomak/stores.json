@@ -1,0 +1,458 @@
+[
+ {
+  "id": "1",
+  "name": "КИСЕЛА ВОДА",
+  "products": 2962,
+  "pages": 30
+ },
+ {
+  "id": "2",
+  "name": "КУМАНОВО 2",
+  "products": 2739,
+  "pages": 28
+ },
+ {
+  "id": "3",
+  "name": "КАРПОШ 2",
+  "products": 1304,
+  "pages": 14
+ },
+ {
+  "id": "4",
+  "name": "АВТОКОМАНДА",
+  "products": 2008,
+  "pages": 21
+ },
+ {
+  "id": "5",
+  "name": "БУТЕЛ",
+  "products": 2559,
+  "pages": 26
+ },
+ {
+  "id": "6",
+  "name": "АЕРОДРОМ 2",
+  "products": 2433,
+  "pages": 25
+ },
+ {
+  "id": "7",
+  "name": "ТАФТАЛИЏЕ",
+  "products": 2130,
+  "pages": 22
+ },
+ {
+  "id": "8",
+  "name": "МЛЕЧЕН",
+  "products": 2390,
+  "pages": 24
+ },
+ {
+  "id": "9",
+  "name": "ОХРИД 1",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "10",
+  "name": "КУМАНОВО 3",
+  "products": 2516,
+  "pages": 26
+ },
+ {
+  "id": "11",
+  "name": "АЕРОДРОМ 1",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "12",
+  "name": "КАРПОШ 4",
+  "products": 2020,
+  "pages": 21
+ },
+ {
+  "id": "13",
+  "name": "СИНГЕЛИЧ",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "14",
+  "name": "ЦЕНТАР",
+  "products": 1945,
+  "pages": 20
+ },
+ {
+  "id": "16",
+  "name": "КАПИШТЕЦ",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "17",
+  "name": "ЃОРЧЕ ПЕТРОВ 2",
+  "products": 2431,
+  "pages": 25
+ },
+ {
+  "id": "18",
+  "name": "ДРАЧЕВО",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "19",
+  "name": "КУМАНОВО 1",
+  "products": 2968,
+  "pages": 30
+ },
+ {
+  "id": "20",
+  "name": "ВОДЊАНСКА",
+  "products": 2268,
+  "pages": 23
+ },
+ {
+  "id": "21",
+  "name": "БУЊАКОВЕЦ",
+  "products": 1973,
+  "pages": 20
+ },
+ {
+  "id": "22",
+  "name": "НОВО ЛИСИЧЕ",
+  "products": 2222,
+  "pages": 23
+ },
+ {
+  "id": "23",
+  "name": "ХИПОДРОМ",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "24",
+  "name": "РАСАДНИК",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "25",
+  "name": "НОВО ЛИСИЧЕ 2",
+  "products": 2617,
+  "pages": 27
+ },
+ {
+  "id": "26",
+  "name": "ТОПАНСКО ПОЛЕ",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "27",
+  "name": "ЧАИР",
+  "products": 3156,
+  "pages": 32
+ },
+ {
+  "id": "28",
+  "name": "КОЗЛЕ",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "29",
+  "name": "МИЧУРИН",
+  "products": 2232,
+  "pages": 23
+ },
+ {
+  "id": "30",
+  "name": "ШТИП",
+  "products": 2760,
+  "pages": 28
+ },
+ {
+  "id": "31",
+  "name": "ГОРЧЕ ДЕКСИОН",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "32",
+  "name": "ТЕТОВО",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "33",
+  "name": "СЕВЕР",
+  "products": 2892,
+  "pages": 29
+ },
+ {
+  "id": "34",
+  "name": "РАДИШАНИ",
+  "products": 2321,
+  "pages": 24
+ },
+ {
+  "id": "35",
+  "name": "ЧЕНТО 2",
+  "products": 2527,
+  "pages": 26
+ },
+ {
+  "id": "36",
+  "name": "ИЛИНДЕН",
+  "products": 2772,
+  "pages": 28
+ },
+ {
+  "id": "37",
+  "name": "КУМАНОВО 4",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "38",
+  "name": "ПРИЛЕП",
+  "products": 2507,
+  "pages": 26
+ },
+ {
+  "id": "39",
+  "name": "КОЧАНИ",
+  "products": 2816,
+  "pages": 29
+ },
+ {
+  "id": "40",
+  "name": "ТЕТОВО 2",
+  "products": 2420,
+  "pages": 25
+ },
+ {
+  "id": "41",
+  "name": "ВЕЛЕС",
+  "products": 2625,
+  "pages": 27
+ },
+ {
+  "id": "42",
+  "name": "НЕГОТИНО",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "43",
+  "name": "ВЛАЕ",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "44",
+  "name": "РЕСЕН",
+  "products": 2833,
+  "pages": 29
+ },
+ {
+  "id": "45",
+  "name": "ПРОБИШТИП",
+  "products": 2633,
+  "pages": 27
+ },
+ {
+  "id": "46",
+  "name": "ШТИП 2",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "47",
+  "name": "ГЕВГЕЛИЈА",
+  "products": 2503,
+  "pages": 26
+ },
+ {
+  "id": "48",
+  "name": "СТРУМИЦА",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "49",
+  "name": "ГОСТИВАР",
+  "products": 2651,
+  "pages": 27
+ },
+ {
+  "id": "50",
+  "name": "БИТОЛА",
+  "products": 2628,
+  "pages": 27
+ },
+ {
+  "id": "51",
+  "name": "ОХРИД 2",
+  "products": 2428,
+  "pages": 25
+ },
+ {
+  "id": "52",
+  "name": "РАДОВИШ",
+  "products": 2413,
+  "pages": 25
+ },
+ {
+  "id": "53",
+  "name": "БИТОЛА 2",
+  "products": 2791,
+  "pages": 28
+ },
+ {
+  "id": "54",
+  "name": "КИЧЕВО",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "55",
+  "name": "СТРУМИЦА 2",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "56",
+  "name": "КАВАДАРЦИ",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "57",
+  "name": "СТРУГА",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "58",
+  "name": "ДЕЛЧЕВО",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "59",
+  "name": "ВИНИЦА",
+  "products": 2860,
+  "pages": 29
+ },
+ {
+  "id": "60",
+  "name": "ТЕТОВО 3",
+  "products": 2776,
+  "pages": 28
+ },
+ {
+  "id": "61",
+  "name": "КРИВА ПАЛАНКА",
+  "products": 2918,
+  "pages": 30
+ },
+ {
+  "id": "62",
+  "name": "ПРИЛЕП 2",
+  "products": 2431,
+  "pages": 25
+ },
+ {
+  "id": "63",
+  "name": "КИСЕЛА ВОДА 2",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "64",
+  "name": "ПЕТРОВЕЦ",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "65",
+  "name": "ВЕЛЕС 2",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "66",
+  "name": "НОВОСЕЛСКИ ПАТ",
+  "products": 2433,
+  "pages": 25
+ },
+ {
+  "id": "67",
+  "name": "СВЕТИ НИКОЛЕ",
+  "products": 2691,
+  "pages": 27
+ },
+ {
+  "id": "68",
+  "name": "БЕРОВО",
+  "products": 2645,
+  "pages": 27
+ },
+ {
+  "id": "69",
+  "name": "КРАТОВО",
+  "products": 2886,
+  "pages": 29
+ },
+ {
+  "id": "70",
+  "name": "ДЕБАР",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "71",
+  "name": "ШТИП 3",
+  "products": 2934,
+  "pages": 30
+ },
+ {
+  "id": "72",
+  "name": "ДРАЧЕВО 2",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "73",
+  "name": "ВЛАЕ 2 АЛЕКСАНДРИЈА",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "74",
+  "name": "ЧАИР 2",
+  "products": 3254,
+  "pages": 33
+ },
+ {
+  "id": "75",
+  "name": "СТРУГА 2",
+  "products": 2752,
+  "pages": 28
+ },
+ {
+  "id": "76",
+  "name": "КУМАНОВО 5",
+  "products": 2755,
+  "pages": 28
+ },
+ {
+  "id": "77",
+  "name": "КОЧАНИ 2",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "78",
+  "name": "МАРКЕТ МАЏАРИ",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "79",
+  "name": "СТРУМИЦА 3",
+  "products": 2842,
+  "pages": 29
+ },
+ {
+  "id": "80",
+  "name": "МАК. КАМЕНИЦА",
+  "products": 2793,
+  "pages": 28
+ },
+ {
+  "id": "81",
+  "name": "ЈУЖЕН БУЛЕВАР",
+  "products": 2570,
+  "pages": 26
+ },
+ {
+  "id": "82",
+  "name": "МАРКЕТ СТРУМИЦА 4",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ }
+]
