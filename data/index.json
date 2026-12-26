@@ -1,0 +1,188 @@
+{
+ "generated_utc": "2026-12-26T10:42:49Z",
+ "chains": {
+  "kam": {
+   "stores": 85,
+   "ok": 85,
+   "products": 145906,
+   "updated_utc": "2026-12-26T10:42:49Z",
+   "errors": []
+  },
+  "ramstore": {
+   "stores": 36,
+   "ok": 36,
+   "products": 170373,
+   "updated_utc": "2026-12-26T10:42:49Z",
+   "errors": []
+  },
+  "spar": {
+   "stores": 60,
+   "ok": 60,
+   "products": 421288,
+   "updated_utc": "2026-12-26T10:42:49Z",
+   "errors": []
+  },
+  "stokomak": {
+   "stores": 81,
+   "ok": 58,
+   "products": 149513,
+   "updated_utc": "2026-12-26T10:42:49Z",
+   "errors": [
+    {
+     "id": "8",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "23",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "24",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "27",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "28",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "31",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "36",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "41",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "42",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "45",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "48",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "53",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "54",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "56",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "58",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "60",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "61",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "65",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "72",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "78",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+   ]
+  },
+  "vero": {
+   "stores": 17,
+   "ok": 17,
+   "products": 239059,
+   "updated_utc": "2026-12-26T10:42:49Z",
+   "errors": []
+  },
+  "zito": {
+   "stores": 95,
+   "ok": 82,
+   "products": 368235,
+   "updated_utc": "2026-12-26T10:42:49Z",
+   "errors": [
+    {
+     "id": "18",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "24",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "25",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "30",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "34",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "39",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "43",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "68",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "81",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "85",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "86",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "89",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+     "id": "92",
+     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+   ]
+  },
+  "zur": {
+   "stores": 21,
+   "ok": 21,
+   "products": 112803,
+   "updated_utc": "2026-12-26T10:42:49Z",
+   "errors": []
+  }
+ }
+}
