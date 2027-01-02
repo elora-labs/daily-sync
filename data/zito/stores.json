@@ -1,0 +1,556 @@
+[
+ {
+  "id": "2",
+  "name": "2 Трговски - Велес",
+  "products": 4361,
+  "pages": 44
+ },
+ {
+  "id": "3",
+  "name": "3 Струмица 4",
+  "products": 5100,
+  "pages": 52
+ },
+ {
+  "id": "4",
+  "name": "4 Пазар - Кочани",
+  "products": 3237,
+  "pages": 33
+ },
+ {
+  "id": "5",
+  "name": "5 Делчево 2",
+  "products": 5950,
+  "pages": 60
+ },
+ {
+  "id": "6",
+  "name": "6 Куманово - Трговски",
+  "products": 0,
+  "pages": 1
+ },
+ {
+  "id": "7",
+  "name": "7 Интернат - Велес",
+  "products": 4520,
+  "pages": 46
+ },
+ {
+  "id": "8",
+  "name": "8 Бутел1 - Скопје",
+  "products": 5724,
+  "pages": 58
+ },
+ {
+  "id": "9",
+  "name": "9 Жито Ване - Велес",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "10",
+  "name": "10 Жито Ване Кат",
+  "products": 3972,
+  "pages": 40
+ },
+ {
+  "id": "11",
+  "name": "11 Ѓорче - Скопје",
+  "products": 4040,
+  "pages": 41
+ },
+ {
+  "id": "12",
+  "name": "12 Демир капија",
+  "products": 4700,
+  "pages": 48
+ },
+ {
+  "id": "13",
+  "name": "13 Центар ЗОИЛ - Скопје",
+  "products": 4017,
+  "pages": 41
+ },
+ {
+  "id": "14",
+  "name": "14 Мичурин - Скопје",
+  "products": 4551,
+  "pages": 46
+ },
+ {
+  "id": "15",
+  "name": "15 Соколана - Велес",
+  "products": 4198,
+  "pages": 42
+ },
+ {
+  "id": "16",
+  "name": "16 Центар - Велес",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "17",
+  "name": "17 Автобуска - Кочани",
+  "products": 6290,
+  "pages": 63
+ },
+ {
+  "id": "18",
+  "name": "18 Баумаркет - Скопје",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "19",
+  "name": "19 Фонтана - Велес",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "20",
+  "name": "20 Багремче - Велес",
+  "products": 4054,
+  "pages": 41
+ },
+ {
+  "id": "21",
+  "name": "21 Градско",
+  "products": 4512,
+  "pages": 46
+ },
+ {
+  "id": "22",
+  "name": "22 Илинден - Скопје",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "23",
+  "name": "23 Рид - Прилеп",
+  "products": 4397,
+  "pages": 44
+ },
+ {
+  "id": "24",
+  "name": "24 Штип Сењак",
+  "products": 6517,
+  "pages": 66
+ },
+ {
+  "id": "25",
+  "name": "25 Виница",
+  "products": 6641,
+  "pages": 67
+ },
+ {
+  "id": "26",
+  "name": "26 Неготино",
+  "products": 5692,
+  "pages": 57
+ },
+ {
+  "id": "27",
+  "name": "27 Делчево",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "28",
+  "name": "28 Росоман",
+  "products": 4019,
+  "pages": 41
+ },
+ {
+  "id": "29",
+  "name": "29 Општина - Велес",
+  "products": 5879,
+  "pages": 59
+ },
+ {
+  "id": "30",
+  "name": "30 Струмица 1",
+  "products": 6169,
+  "pages": 62
+ },
+ {
+  "id": "31",
+  "name": "31 Кавадарци 2",
+  "products": 3769,
+  "pages": 38
+ },
+ {
+  "id": "32",
+  "name": "32 Поток - Тетово",
+  "products": 5283,
+  "pages": 53
+ },
+ {
+  "id": "33",
+  "name": "33 Валандово",
+  "products": 500,
+  "pages": 6
+ },
+ {
+  "id": "34",
+  "name": "34 Гостивар",
+  "products": 0,
+  "pages": 1
+ },
+ {
+  "id": "35",
+  "name": "35 Ново Лисиче - Скопје",
+  "products": 7147,
+  "pages": 72
+ },
+ {
+  "id": "36",
+  "name": "36 К.Вода Расадник 2",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "37",
+  "name": "37 Градски Саат - Велес",
+  "products": 4069,
+  "pages": 41
+ },
+ {
+  "id": "38",
+  "name": "38 Аеродром Пазар - Скопје",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "39",
+  "name": "39 Кисела Вода 2 - Скопје",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "40",
+  "name": "40 Бутел2 - Скопје",
+  "products": 6987,
+  "pages": 70
+ },
+ {
+  "id": "41",
+  "name": "41 Кеј - Прилеп",
+  "products": 4409,
+  "pages": 45
+ },
+ {
+  "id": "42",
+  "name": "42 Облешево",
+  "products": 5500,
+  "pages": 56
+ },
+ {
+  "id": "43",
+  "name": "43 Железара - Скопје",
+  "products": 6829,
+  "pages": 69
+ },
+ {
+  "id": "44",
+  "name": "44 Драчево1 - Скопје",
+  "products": 4463,
+  "pages": 45
+ },
+ {
+  "id": "45",
+  "name": "45 Превалец",
+  "products": 3658,
+  "pages": 37
+ },
+ {
+  "id": "46",
+  "name": "46 Аеродром Тобако - Скопје",
+  "products": 4015,
+  "pages": 41
+ },
+ {
+  "id": "47",
+  "name": "47 Аеродром Капитол - Скопје",
+  "products": 2300,
+  "pages": 24
+ },
+ {
+  "id": "48",
+  "name": "48 Влае - Скопје",
+  "products": 6403,
+  "pages": 65
+ },
+ {
+  "id": "49",
+  "name": "49 Чашка",
+  "products": 3,
+  "pages": 2
+ },
+ {
+  "id": "50",
+  "name": "50 Влез - Кочани",
+  "products": 4680,
+  "pages": 47
+ },
+ {
+  "id": "51",
+  "name": "51 КиМ - Велес",
+  "products": 3951,
+  "pages": 40
+ },
+ {
+  "id": "52",
+  "name": "52 Касарна - Битола",
+  "products": 4586,
+  "pages": 46
+ },
+ {
+  "id": "53",
+  "name": "53 Градинка - Велес",
+  "products": 5363,
+  "pages": 54
+ },
+ {
+  "id": "54",
+  "name": "54 Брвеница - Тетово",
+  "products": 5785,
+  "pages": 58
+ },
+ {
+  "id": "55",
+  "name": "55 Којник - Велес",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "56",
+  "name": "56 Аеродром Поликлиника -Скопје",
+  "products": 6683,
+  "pages": 67
+ },
+ {
+  "id": "57",
+  "name": "57-Петровец - Скопје",
+  "products": 5889,
+  "pages": 59
+ },
+ {
+  "id": "58",
+  "name": "58 Битола-2",
+  "products": 5822,
+  "pages": 59
+ },
+ {
+  "id": "59",
+  "name": "59 Куманово",
+  "products": 4505,
+  "pages": 46
+ },
+ {
+  "id": "60",
+  "name": "60 Македонска Каменица",
+  "products": 5802,
+  "pages": 59
+ },
+ {
+  "id": "61",
+  "name": "61 Автокоманда - Скопје",
+  "products": 4503,
+  "pages": 46
+ },
+ {
+  "id": "62",
+  "name": "62 Гимназија",
+  "products": 5542,
+  "pages": 56
+ },
+ {
+  "id": "63",
+  "name": "63 Гимназија-Дом",
+  "products": 3055,
+  "pages": 31
+ },
+ {
+  "id": "64",
+  "name": "64 Битола-3",
+  "products": 400,
+  "pages": 5
+ },
+ {
+  "id": "65",
+  "name": "65 Илинден 2",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "66",
+  "name": "66 Волково - Скопје",
+  "products": 5977,
+  "pages": 60
+ },
+ {
+  "id": "67",
+  "name": "67 Ламели Кичево",
+  "products": 14,
+  "pages": 2
+ },
+ {
+  "id": "68",
+  "name": "68 Девеана Кичево",
+  "products": 6245,
+  "pages": 63
+ },
+ {
+  "id": "69",
+  "name": "69 жито Гостивар Автобуска",
+  "products": 6943,
+  "pages": 70
+ },
+ {
+  "id": "70",
+  "name": "70 Гевгелија",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "71",
+  "name": "71 Жито Свети Николе Автобуска",
+  "products": 0,
+  "pages": 1
+ },
+ {
+  "id": "72",
+  "name": "72 Жито Кочани Излез",
+  "products": 5591,
+  "pages": 56
+ },
+ {
+  "id": "73",
+  "name": "73 Жито ПробиШтип Автобуска",
+  "products": 7155,
+  "pages": 72
+ },
+ {
+  "id": "74",
+  "name": "74 Жито Струмица 2",
+  "products": 6549,
+  "pages": 66
+ },
+ {
+  "id": "75",
+  "name": "75 Жито Штип 2 Влез",
+  "products": 6220,
+  "pages": 63
+ },
+ {
+  "id": "76",
+  "name": "76 Жито Штип Центар",
+  "products": 0,
+  "pages": 1
+ },
+ {
+  "id": "78",
+  "name": "78 Ла Фамилиа Велес",
+  "products": 2319,
+  "pages": 24
+ },
+ {
+  "id": "79",
+  "name": "79 Ла Фамилиа Центар",
+  "products": 2110,
+  "pages": 22
+ },
+ {
+  "id": "80",
+  "name": "80 Ла Фамилиа ЕАСТ ГАТЕ",
+  "products": 2055,
+  "pages": 21
+ },
+ {
+  "id": "81",
+  "name": "81 Ла Фамилиа Кавадарци",
+  "products": 1586,
+  "pages": 16
+ },
+ {
+  "id": "82",
+  "name": "82 Жито Којник",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "83",
+  "name": "83 Жито Дос Велес",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "84",
+  "name": "84 Куманово 3",
+  "products": 0,
+  "pages": 1
+ },
+ {
+  "id": "85",
+  "name": "85 Струмица 3",
+  "products": 6344,
+  "pages": 64
+ },
+ {
+  "id": "86",
+  "name": "86 Струга",
+  "products": 0,
+  "pages": 1
+ },
+ {
+  "id": "87",
+  "name": "87 Охрид",
+  "products": 2724,
+  "pages": 28
+ },
+ {
+  "id": "88",
+  "name": "88 Ла Фамилија Охрид",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "89",
+  "name": "89 Штип градинка",
+  "products": 7,
+  "pages": 2
+ },
+ {
+  "id": "90",
+  "name": "90 Чашка",
+  "products": 4955,
+  "pages": 50
+ },
+ {
+  "id": "91",
+  "name": "91 Тетово тетовчанка",
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
+ {
+  "id": "92",
+  "name": "92 Тетово општина",
+  "products": 1527,
+  "pages": 16
+ },
+ {
+  "id": "93",
+  "name": "93 Бауман",
+  "products": 5559,
+  "pages": 56
+ },
+ {
+  "id": "94",
+  "name": "94 Кавадарци",
+  "products": 4645,
+  "pages": 47
+ },
+ {
+  "id": "95",
+  "name": "95 Драчево 2",
+  "products": 4215,
+  "pages": 43
+ },
+ {
+  "id": "96",
+  "name": "96 Радовиш",
+  "products": 0,
+  "pages": 1
+ },
+ {
+  "id": "97",
+  "name": "97 Гевгелија 2",
+  "products": 7408,
+  "pages": 75
+ }
+]
